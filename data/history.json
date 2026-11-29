@@ -1,21 +1,6 @@
 {
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "recent_activities": [
-    {
-      "name": "Bedtime yoga",
-      "date": "2026-11-25",
-      "slot": "evening"
-    },
-    {
-      "name": "Storytime with family",
-      "date": "2026-11-25",
-      "slot": "evening"
-    },
-    {
-      "name": "Soft toy tea party",
-      "date": "2026-11-25",
-      "slot": "evening"
-    },
     {
       "name": "Cuddle & chat about the day",
       "date": "2026-11-26",
@@ -59,6 +44,21 @@
     {
       "name": "Build something with Duplo",
       "date": "2026-11-28",
+      "slot": "evening"
+    },
+    {
+      "name": "Gentle music listening",
+      "date": "2026-11-29",
+      "slot": "evening"
+    },
+    {
+      "name": "Puppet show",
+      "date": "2026-11-29",
+      "slot": "evening"
+    },
+    {
+      "name": "Warm milk & chat",
+      "date": "2026-11-29",
       "slot": "evening"
     }
   ]
