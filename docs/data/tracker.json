@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "streak_days": 1,
   "total_stars": 0,
   "history": {
@@ -1427,6 +1427,31 @@
           "id": "2026-11-30-evening-2",
           "name": "Soft toy tea party",
           "emoji": "🧸",
+          "category": "creative",
+          "completed": false
+        }
+      ]
+    },
+    "2026-12-01": {
+      "morning": [
+        {
+          "id": "2026-12-01-morning-0",
+          "name": "Morning stretches",
+          "emoji": "🤸",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-01-morning-1",
+          "name": "Draw a smiley face",
+          "emoji": "😊",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-01-morning-2",
+          "name": "Pack school bag together",
+          "emoji": "🎒",
           "category": "creative",
           "completed": false
         }
