@@ -1455,6 +1455,29 @@
           "category": "creative",
           "completed": false
         }
+      ],
+      "afternoon": [
+        {
+          "id": "2026-12-01-afternoon-0",
+          "name": "Pretend cooking",
+          "emoji": "🍳",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-01-afternoon-1",
+          "name": "Ball games",
+          "emoji": "⚽",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-01-afternoon-2",
+          "name": "Treasure hunt",
+          "emoji": "🗺️",
+          "category": "creative",
+          "completed": false
+        }
       ]
     }
   },

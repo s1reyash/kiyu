@@ -60,6 +60,21 @@
       "name": "Pack school bag together",
       "date": "2026-12-01",
       "slot": "morning"
+    },
+    {
+      "name": "Pretend cooking",
+      "date": "2026-12-01",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Ball games",
+      "date": "2026-12-01",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Treasure hunt",
+      "date": "2026-12-01",
+      "slot": "afternoon"
     }
   ]
 }
