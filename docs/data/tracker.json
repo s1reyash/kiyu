@@ -1507,22 +1507,22 @@
       "evening": [
         {
           "id": "2026-12-02-evening-0",
-          "name": "Cuddle & chat about the day",
-          "emoji": "🤗",
+          "name": "Shadow play with flashlight",
+          "emoji": "🔦",
           "category": "creative",
           "completed": false
         },
         {
           "id": "2026-12-02-evening-1",
-          "name": "Look at family photos",
-          "emoji": "📸",
+          "name": "Watch a short cartoon",
+          "emoji": "📺",
           "category": "creative",
           "completed": false
         },
         {
           "id": "2026-12-02-evening-2",
-          "name": "Sticker activity",
-          "emoji": "⭐",
+          "name": "Bedtime yoga",
+          "emoji": "🧘",
           "category": "creative",
           "completed": false
         }

@@ -90,6 +90,21 @@
       "name": "Sticker activity",
       "date": "2026-12-02",
       "slot": "evening"
+    },
+    {
+      "name": "Shadow play with flashlight",
+      "date": "2026-12-02",
+      "slot": "evening"
+    },
+    {
+      "name": "Watch a short cartoon",
+      "date": "2026-12-02",
+      "slot": "evening"
+    },
+    {
+      "name": "Bedtime yoga",
+      "date": "2026-12-02",
+      "slot": "evening"
     }
   ]
 }
