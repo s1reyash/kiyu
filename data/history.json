@@ -75,6 +75,21 @@
       "name": "Puzzle solving",
       "date": "2026-12-02",
       "slot": "afternoon"
+    },
+    {
+      "name": "Cuddle & chat about the day",
+      "date": "2026-12-02",
+      "slot": "evening"
+    },
+    {
+      "name": "Look at family photos",
+      "date": "2026-12-02",
+      "slot": "evening"
+    },
+    {
+      "name": "Sticker activity",
+      "date": "2026-12-02",
+      "slot": "evening"
     }
   ]
 }
