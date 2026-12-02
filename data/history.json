@@ -1,21 +1,6 @@
 {
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "recent_activities": [
-    {
-      "name": "Goodnight storytime",
-      "date": "2026-11-28",
-      "slot": "evening"
-    },
-    {
-      "name": "Star gazing",
-      "date": "2026-11-28",
-      "slot": "evening"
-    },
-    {
-      "name": "Build something with Duplo",
-      "date": "2026-11-28",
-      "slot": "evening"
-    },
     {
       "name": "Gentle music listening",
       "date": "2026-11-29",
@@ -74,6 +59,21 @@
     {
       "name": "Treasure hunt",
       "date": "2026-12-01",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Dance party",
+      "date": "2026-12-02",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Building with blocks",
+      "date": "2026-12-02",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Puzzle solving",
+      "date": "2026-12-02",
       "slot": "afternoon"
     }
   ]
