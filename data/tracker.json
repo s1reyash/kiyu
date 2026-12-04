@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "streak_days": 1,
   "total_stars": 0,
   "history": {
@@ -1548,6 +1548,31 @@
           "id": "2026-12-03-afternoon-2",
           "name": "Balloon games",
           "emoji": "🎈",
+          "category": "creative",
+          "completed": false
+        }
+      ]
+    },
+    "2026-12-04": {
+      "morning": [
+        {
+          "id": "2026-12-04-morning-0",
+          "name": "Count to 10 together",
+          "emoji": "🔢",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-04-morning-1",
+          "name": "Sing a nursery rhyme",
+          "emoji": "🎵",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-04-morning-2",
+          "name": "Breakfast helper",
+          "emoji": "🥣",
           "category": "creative",
           "completed": false
         }

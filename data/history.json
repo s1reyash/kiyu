@@ -1,21 +1,6 @@
 {
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "recent_activities": [
-    {
-      "name": "Lullaby singing",
-      "date": "2026-11-30",
-      "slot": "evening"
-    },
-    {
-      "name": "Storytime with family",
-      "date": "2026-11-30",
-      "slot": "evening"
-    },
-    {
-      "name": "Soft toy tea party",
-      "date": "2026-11-30",
-      "slot": "evening"
-    },
     {
       "name": "Morning stretches",
       "date": "2026-12-01",
@@ -105,6 +90,21 @@
       "name": "Balloon games",
       "date": "2026-12-03",
       "slot": "afternoon"
+    },
+    {
+      "name": "Count to 10 together",
+      "date": "2026-12-04",
+      "slot": "morning"
+    },
+    {
+      "name": "Sing a nursery rhyme",
+      "date": "2026-12-04",
+      "slot": "morning"
+    },
+    {
+      "name": "Breakfast helper",
+      "date": "2026-12-04",
+      "slot": "morning"
     }
   ]
 }
