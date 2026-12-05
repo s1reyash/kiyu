@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-05",
   "streak_days": 1,
   "total_stars": 0,
   "history": {
@@ -1573,6 +1573,31 @@
           "id": "2026-12-04-morning-2",
           "name": "Breakfast helper",
           "emoji": "🥣",
+          "category": "creative",
+          "completed": false
+        }
+      ]
+    },
+    "2026-12-05": {
+      "evening": [
+        {
+          "id": "2026-12-05-evening-0",
+          "name": "Gentle music listening",
+          "emoji": "🎧",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-05-evening-1",
+          "name": "Drawing the day's adventure",
+          "emoji": "✏️",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-05-evening-2",
+          "name": "Warm milk & chat",
+          "emoji": "🥛",
           "category": "creative",
           "completed": false
         }

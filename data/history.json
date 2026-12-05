@@ -1,36 +1,6 @@
 {
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-05",
   "recent_activities": [
-    {
-      "name": "Morning stretches",
-      "date": "2026-12-01",
-      "slot": "morning"
-    },
-    {
-      "name": "Draw a smiley face",
-      "date": "2026-12-01",
-      "slot": "morning"
-    },
-    {
-      "name": "Pack school bag together",
-      "date": "2026-12-01",
-      "slot": "morning"
-    },
-    {
-      "name": "Pretend cooking",
-      "date": "2026-12-01",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Ball games",
-      "date": "2026-12-01",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Treasure hunt",
-      "date": "2026-12-01",
-      "slot": "afternoon"
-    },
     {
       "name": "Dance party",
       "date": "2026-12-02",
@@ -105,6 +75,21 @@
       "name": "Breakfast helper",
       "date": "2026-12-04",
       "slot": "morning"
+    },
+    {
+      "name": "Gentle music listening",
+      "date": "2026-12-05",
+      "slot": "evening"
+    },
+    {
+      "name": "Drawing the day's adventure",
+      "date": "2026-12-05",
+      "slot": "evening"
+    },
+    {
+      "name": "Warm milk & chat",
+      "date": "2026-12-05",
+      "slot": "evening"
     }
   ]
 }
