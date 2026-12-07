@@ -1,21 +1,6 @@
 {
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-07",
   "recent_activities": [
-    {
-      "name": "Playground time",
-      "date": "2026-12-03",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Outdoor cycling",
-      "date": "2026-12-03",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Balloon games",
-      "date": "2026-12-03",
-      "slot": "afternoon"
-    },
     {
       "name": "Count to 10 together",
       "date": "2026-12-04",
@@ -59,6 +44,21 @@
     {
       "name": "Star gazing",
       "date": "2026-12-06",
+      "slot": "evening"
+    },
+    {
+      "name": "Soft toy tea party",
+      "date": "2026-12-07",
+      "slot": "evening"
+    },
+    {
+      "name": "Bedtime yoga",
+      "date": "2026-12-07",
+      "slot": "evening"
+    },
+    {
+      "name": "Shadow play with flashlight",
+      "date": "2026-12-07",
       "slot": "evening"
     }
   ]
