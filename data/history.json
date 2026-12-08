@@ -75,6 +75,21 @@
       "name": "Car & truck play",
       "date": "2026-12-08",
       "slot": "afternoon"
+    },
+    {
+      "name": "Watch a short cartoon",
+      "date": "2026-12-08",
+      "slot": "evening"
+    },
+    {
+      "name": "Storytime with family",
+      "date": "2026-12-08",
+      "slot": "evening"
+    },
+    {
+      "name": "Lullaby singing",
+      "date": "2026-12-08",
+      "slot": "evening"
     }
   ]
 }
