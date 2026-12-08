@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "streak_days": 1,
   "total_stars": 0,
   "history": {
@@ -1648,6 +1648,31 @@
           "id": "2026-12-07-evening-2",
           "name": "Shadow play with flashlight",
           "emoji": "🔦",
+          "category": "creative",
+          "completed": false
+        }
+      ]
+    },
+    "2026-12-08": {
+      "morning": [
+        {
+          "id": "2026-12-08-morning-0",
+          "name": "Sing a nursery rhyme",
+          "emoji": "🎵",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-08-morning-1",
+          "name": "Water the plants",
+          "emoji": "🌱",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-08-morning-2",
+          "name": "Draw a smiley face",
+          "emoji": "😊",
           "category": "creative",
           "completed": false
         }

@@ -1,21 +1,6 @@
 {
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "recent_activities": [
-    {
-      "name": "Count to 10 together",
-      "date": "2026-12-04",
-      "slot": "morning"
-    },
-    {
-      "name": "Sing a nursery rhyme",
-      "date": "2026-12-04",
-      "slot": "morning"
-    },
-    {
-      "name": "Breakfast helper",
-      "date": "2026-12-04",
-      "slot": "morning"
-    },
     {
       "name": "Gentle music listening",
       "date": "2026-12-05",
@@ -60,6 +45,21 @@
       "name": "Shadow play with flashlight",
       "date": "2026-12-07",
       "slot": "evening"
+    },
+    {
+      "name": "Sing a nursery rhyme",
+      "date": "2026-12-08",
+      "slot": "morning"
+    },
+    {
+      "name": "Water the plants",
+      "date": "2026-12-08",
+      "slot": "morning"
+    },
+    {
+      "name": "Draw a smiley face",
+      "date": "2026-12-08",
+      "slot": "morning"
     }
   ]
 }
