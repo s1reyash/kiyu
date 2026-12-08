@@ -1676,6 +1676,29 @@
           "category": "creative",
           "completed": false
         }
+      ],
+      "afternoon": [
+        {
+          "id": "2026-12-08-afternoon-0",
+          "name": "Pretend cooking",
+          "emoji": "🍳",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-08-afternoon-1",
+          "name": "Outdoor cycling",
+          "emoji": "🚲",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-08-afternoon-2",
+          "name": "Car & truck play",
+          "emoji": "🚗",
+          "category": "creative",
+          "completed": false
+        }
       ]
     }
   },
