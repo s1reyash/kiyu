@@ -1,21 +1,6 @@
 {
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "recent_activities": [
-    {
-      "name": "Gentle music listening",
-      "date": "2026-12-05",
-      "slot": "evening"
-    },
-    {
-      "name": "Drawing the day's adventure",
-      "date": "2026-12-05",
-      "slot": "evening"
-    },
-    {
-      "name": "Warm milk & chat",
-      "date": "2026-12-05",
-      "slot": "evening"
-    },
     {
       "name": "Goodnight storytime",
       "date": "2026-12-06",
@@ -90,6 +75,21 @@
       "name": "Lullaby singing",
       "date": "2026-12-08",
       "slot": "evening"
+    },
+    {
+      "name": "Breakfast helper",
+      "date": "2026-12-09",
+      "slot": "morning"
+    },
+    {
+      "name": "Count to 10 together",
+      "date": "2026-12-09",
+      "slot": "morning"
+    },
+    {
+      "name": "Feed the birds",
+      "date": "2026-12-09",
+      "slot": "morning"
     }
   ]
 }
