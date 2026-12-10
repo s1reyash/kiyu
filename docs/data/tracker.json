@@ -1772,6 +1772,29 @@
           "category": "creative",
           "completed": false
         }
+      ],
+      "afternoon": [
+        {
+          "id": "2026-12-10-afternoon-0",
+          "name": "Playground time",
+          "emoji": "🛝",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-10-afternoon-1",
+          "name": "Animal figures play",
+          "emoji": "🦕",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-10-afternoon-2",
+          "name": "Puzzle solving",
+          "emoji": "🧩",
+          "category": "creative",
+          "completed": false
+        }
       ]
     }
   },
