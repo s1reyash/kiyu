@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "streak_days": 1,
   "total_stars": 0,
   "history": {
@@ -1744,6 +1744,31 @@
           "id": "2026-12-09-morning-2",
           "name": "Feed the birds",
           "emoji": "🐦",
+          "category": "creative",
+          "completed": false
+        }
+      ]
+    },
+    "2026-12-10": {
+      "morning": [
+        {
+          "id": "2026-12-10-morning-0",
+          "name": "Pack school bag together",
+          "emoji": "🎒",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-10-morning-1",
+          "name": "Pick today's outfit",
+          "emoji": "👕",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-10-morning-2",
+          "name": "Morning stretches",
+          "emoji": "🤸",
           "category": "creative",
           "completed": false
         }

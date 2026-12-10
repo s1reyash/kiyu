@@ -1,21 +1,6 @@
 {
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "recent_activities": [
-    {
-      "name": "Goodnight storytime",
-      "date": "2026-12-06",
-      "slot": "evening"
-    },
-    {
-      "name": "Family movie night",
-      "date": "2026-12-06",
-      "slot": "evening"
-    },
-    {
-      "name": "Star gazing",
-      "date": "2026-12-06",
-      "slot": "evening"
-    },
     {
       "name": "Soft toy tea party",
       "date": "2026-12-07",
@@ -89,6 +74,21 @@
     {
       "name": "Feed the birds",
       "date": "2026-12-09",
+      "slot": "morning"
+    },
+    {
+      "name": "Pack school bag together",
+      "date": "2026-12-10",
+      "slot": "morning"
+    },
+    {
+      "name": "Pick today's outfit",
+      "date": "2026-12-10",
+      "slot": "morning"
+    },
+    {
+      "name": "Morning stretches",
+      "date": "2026-12-10",
       "slot": "morning"
     }
   ]
