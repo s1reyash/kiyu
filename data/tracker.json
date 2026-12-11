@@ -1801,22 +1801,22 @@
       "afternoon": [
         {
           "id": "2026-12-11-afternoon-0",
-          "name": "Building with blocks",
-          "emoji": "🧱",
+          "name": "Coloring & drawing",
+          "emoji": "🎨",
           "category": "creative",
           "completed": false
         },
         {
           "id": "2026-12-11-afternoon-1",
-          "name": "Dance party",
-          "emoji": "💃",
+          "name": "Sand play",
+          "emoji": "🏖️",
           "category": "creative",
           "completed": false
         },
         {
           "id": "2026-12-11-afternoon-2",
-          "name": "Treasure hunt",
-          "emoji": "🗺️",
+          "name": "Ball games",
+          "emoji": "⚽",
           "category": "creative",
           "completed": false
         }
