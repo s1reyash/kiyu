@@ -1,21 +1,6 @@
 {
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "recent_activities": [
-    {
-      "name": "Soft toy tea party",
-      "date": "2026-12-07",
-      "slot": "evening"
-    },
-    {
-      "name": "Bedtime yoga",
-      "date": "2026-12-07",
-      "slot": "evening"
-    },
-    {
-      "name": "Shadow play with flashlight",
-      "date": "2026-12-07",
-      "slot": "evening"
-    },
     {
       "name": "Sing a nursery rhyme",
       "date": "2026-12-08",
@@ -104,6 +89,21 @@
     {
       "name": "Puzzle solving",
       "date": "2026-12-10",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Building with blocks",
+      "date": "2026-12-11",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Dance party",
+      "date": "2026-12-11",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Treasure hunt",
+      "date": "2026-12-11",
       "slot": "afternoon"
     }
   ]
