@@ -1849,22 +1849,22 @@
       "afternoon": [
         {
           "id": "2026-12-12-afternoon-0",
-          "name": "Visit grandparents",
-          "emoji": "👴",
+          "name": "Music & instruments",
+          "emoji": "🥁",
           "category": "creative",
           "completed": false
         },
         {
           "id": "2026-12-12-afternoon-1",
-          "name": "Splash in puddles",
-          "emoji": "💦",
+          "name": "Picnic in the garden",
+          "emoji": "🧺",
           "category": "creative",
           "completed": false
         },
         {
           "id": "2026-12-12-afternoon-2",
-          "name": "Kite flying",
-          "emoji": "🪁",
+          "name": "Ice cream outing",
+          "emoji": "🍦",
           "category": "creative",
           "completed": false
         }

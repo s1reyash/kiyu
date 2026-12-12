@@ -105,6 +105,21 @@
       "name": "Kite flying",
       "date": "2026-12-12",
       "slot": "afternoon"
+    },
+    {
+      "name": "Music & instruments",
+      "date": "2026-12-12",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Picnic in the garden",
+      "date": "2026-12-12",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Ice cream outing",
+      "date": "2026-12-12",
+      "slot": "afternoon"
     }
   ]
 }
