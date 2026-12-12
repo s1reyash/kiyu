@@ -90,6 +90,21 @@
       "name": "Build a blanket fort",
       "date": "2026-12-12",
       "slot": "morning"
+    },
+    {
+      "name": "Visit grandparents",
+      "date": "2026-12-12",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Splash in puddles",
+      "date": "2026-12-12",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Kite flying",
+      "date": "2026-12-12",
+      "slot": "afternoon"
     }
   ]
 }

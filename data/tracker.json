@@ -1845,6 +1845,29 @@
           "category": "creative",
           "completed": false
         }
+      ],
+      "afternoon": [
+        {
+          "id": "2026-12-12-afternoon-0",
+          "name": "Visit grandparents",
+          "emoji": "👴",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-12-afternoon-1",
+          "name": "Splash in puddles",
+          "emoji": "💦",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-12-afternoon-2",
+          "name": "Kite flying",
+          "emoji": "🪁",
+          "category": "creative",
+          "completed": false
+        }
       ]
     }
   },
