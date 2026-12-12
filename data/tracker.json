@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "streak_days": 1,
   "total_stars": 0,
   "history": {
@@ -1817,6 +1817,31 @@
           "id": "2026-12-11-afternoon-2",
           "name": "Ball games",
           "emoji": "⚽",
+          "category": "creative",
+          "completed": false
+        }
+      ]
+    },
+    "2026-12-12": {
+      "morning": [
+        {
+          "id": "2026-12-12-morning-0",
+          "name": "Paper airplane making",
+          "emoji": "✈️",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-12-morning-1",
+          "name": "Baking cookies helper",
+          "emoji": "🍪",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-12-morning-2",
+          "name": "Build a blanket fort",
+          "emoji": "🏰",
           "category": "creative",
           "completed": false
         }

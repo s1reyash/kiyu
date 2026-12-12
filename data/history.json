@@ -1,51 +1,6 @@
 {
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "recent_activities": [
-    {
-      "name": "Sing a nursery rhyme",
-      "date": "2026-12-08",
-      "slot": "morning"
-    },
-    {
-      "name": "Water the plants",
-      "date": "2026-12-08",
-      "slot": "morning"
-    },
-    {
-      "name": "Draw a smiley face",
-      "date": "2026-12-08",
-      "slot": "morning"
-    },
-    {
-      "name": "Pretend cooking",
-      "date": "2026-12-08",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Outdoor cycling",
-      "date": "2026-12-08",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Car & truck play",
-      "date": "2026-12-08",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Watch a short cartoon",
-      "date": "2026-12-08",
-      "slot": "evening"
-    },
-    {
-      "name": "Storytime with family",
-      "date": "2026-12-08",
-      "slot": "evening"
-    },
-    {
-      "name": "Lullaby singing",
-      "date": "2026-12-08",
-      "slot": "evening"
-    },
     {
       "name": "Breakfast helper",
       "date": "2026-12-09",
@@ -120,6 +75,21 @@
       "name": "Ball games",
       "date": "2026-12-11",
       "slot": "afternoon"
+    },
+    {
+      "name": "Paper airplane making",
+      "date": "2026-12-12",
+      "slot": "morning"
+    },
+    {
+      "name": "Baking cookies helper",
+      "date": "2026-12-12",
+      "slot": "morning"
+    },
+    {
+      "name": "Build a blanket fort",
+      "date": "2026-12-12",
+      "slot": "morning"
     }
   ]
 }
