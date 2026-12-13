@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "streak_days": 1,
   "total_stars": 0,
   "history": {
@@ -1865,6 +1865,31 @@
           "id": "2026-12-12-afternoon-2",
           "name": "Ice cream outing",
           "emoji": "🍦",
+          "category": "creative",
+          "completed": false
+        }
+      ]
+    },
+    "2026-12-13": {
+      "morning": [
+        {
+          "id": "2026-12-13-morning-0",
+          "name": "Painting with fingers",
+          "emoji": "🎨",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-13-morning-1",
+          "name": "Pancake making helper",
+          "emoji": "🥞",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-13-morning-2",
+          "name": "Dance to favorite songs",
+          "emoji": "🎵",
           "category": "creative",
           "completed": false
         }

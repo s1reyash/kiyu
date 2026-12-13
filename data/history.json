@@ -1,21 +1,6 @@
 {
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "recent_activities": [
-    {
-      "name": "Breakfast helper",
-      "date": "2026-12-09",
-      "slot": "morning"
-    },
-    {
-      "name": "Count to 10 together",
-      "date": "2026-12-09",
-      "slot": "morning"
-    },
-    {
-      "name": "Feed the birds",
-      "date": "2026-12-09",
-      "slot": "morning"
-    },
     {
       "name": "Pack school bag together",
       "date": "2026-12-10",
@@ -120,6 +105,21 @@
       "name": "Ice cream outing",
       "date": "2026-12-12",
       "slot": "afternoon"
+    },
+    {
+      "name": "Painting with fingers",
+      "date": "2026-12-13",
+      "slot": "morning"
+    },
+    {
+      "name": "Pancake making helper",
+      "date": "2026-12-13",
+      "slot": "morning"
+    },
+    {
+      "name": "Dance to favorite songs",
+      "date": "2026-12-13",
+      "slot": "morning"
     }
   ]
 }
