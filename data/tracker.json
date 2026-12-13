@@ -1893,6 +1893,29 @@
           "category": "creative",
           "completed": false
         }
+      ],
+      "afternoon": [
+        {
+          "id": "2026-12-13-afternoon-0",
+          "name": "Obstacle course at home",
+          "emoji": "🏃",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-13-afternoon-1",
+          "name": "Craft time (paper cutting)",
+          "emoji": "✂️",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-13-afternoon-2",
+          "name": "Swimming pool",
+          "emoji": "🏊",
+          "category": "creative",
+          "completed": false
+        }
       ]
     }
   },

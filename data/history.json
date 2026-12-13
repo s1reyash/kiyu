@@ -120,6 +120,21 @@
       "name": "Dance to favorite songs",
       "date": "2026-12-13",
       "slot": "morning"
+    },
+    {
+      "name": "Obstacle course at home",
+      "date": "2026-12-13",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Craft time (paper cutting)",
+      "date": "2026-12-13",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Swimming pool",
+      "date": "2026-12-13",
+      "slot": "afternoon"
     }
   ]
 }
