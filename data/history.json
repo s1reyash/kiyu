@@ -1,36 +1,6 @@
 {
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-14",
   "recent_activities": [
-    {
-      "name": "Pack school bag together",
-      "date": "2026-12-10",
-      "slot": "morning"
-    },
-    {
-      "name": "Pick today's outfit",
-      "date": "2026-12-10",
-      "slot": "morning"
-    },
-    {
-      "name": "Morning stretches",
-      "date": "2026-12-10",
-      "slot": "morning"
-    },
-    {
-      "name": "Playground time",
-      "date": "2026-12-10",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Animal figures play",
-      "date": "2026-12-10",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Puzzle solving",
-      "date": "2026-12-10",
-      "slot": "afternoon"
-    },
     {
       "name": "Building with blocks",
       "date": "2026-12-11",
@@ -135,6 +105,21 @@
       "name": "Swimming pool",
       "date": "2026-12-13",
       "slot": "afternoon"
+    },
+    {
+      "name": "Brush teeth & wash face",
+      "date": "2026-12-14",
+      "slot": "morning"
+    },
+    {
+      "name": "Sing a nursery rhyme",
+      "date": "2026-12-14",
+      "slot": "morning"
+    },
+    {
+      "name": "Breakfast helper",
+      "date": "2026-12-14",
+      "slot": "morning"
     }
   ]
 }

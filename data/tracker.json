@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-14",
   "streak_days": 1,
   "total_stars": 0,
   "history": {
@@ -1913,6 +1913,31 @@
           "id": "2026-12-13-afternoon-2",
           "name": "Swimming pool",
           "emoji": "🏊",
+          "category": "creative",
+          "completed": false
+        }
+      ]
+    },
+    "2026-12-14": {
+      "morning": [
+        {
+          "id": "2026-12-14-morning-0",
+          "name": "Brush teeth & wash face",
+          "emoji": "🪥",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-14-morning-1",
+          "name": "Sing a nursery rhyme",
+          "emoji": "🎵",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-14-morning-2",
+          "name": "Breakfast helper",
+          "emoji": "🥣",
           "category": "creative",
           "completed": false
         }
