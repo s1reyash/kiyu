@@ -120,6 +120,21 @@
       "name": "Breakfast helper",
       "date": "2026-12-14",
       "slot": "morning"
+    },
+    {
+      "name": "Animal figures play",
+      "date": "2026-12-14",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Car & truck play",
+      "date": "2026-12-14",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Outdoor cycling",
+      "date": "2026-12-14",
+      "slot": "afternoon"
     }
   ]
 }

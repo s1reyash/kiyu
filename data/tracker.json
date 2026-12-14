@@ -1941,6 +1941,29 @@
           "category": "creative",
           "completed": false
         }
+      ],
+      "afternoon": [
+        {
+          "id": "2026-12-14-afternoon-0",
+          "name": "Animal figures play",
+          "emoji": "🦕",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-14-afternoon-1",
+          "name": "Car & truck play",
+          "emoji": "🚗",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-14-afternoon-2",
+          "name": "Outdoor cycling",
+          "emoji": "🚲",
+          "category": "creative",
+          "completed": false
+        }
       ]
     }
   },
