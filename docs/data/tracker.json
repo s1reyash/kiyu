@@ -1989,6 +1989,29 @@
           "category": "creative",
           "completed": false
         }
+      ],
+      "afternoon": [
+        {
+          "id": "2026-12-15-afternoon-0",
+          "name": "Building with blocks",
+          "emoji": "🧱",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-15-afternoon-1",
+          "name": "Sand play",
+          "emoji": "🏖️",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-15-afternoon-2",
+          "name": "Coloring & drawing",
+          "emoji": "🎨",
+          "category": "creative",
+          "completed": false
+        }
       ]
     }
   },

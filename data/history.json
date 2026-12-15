@@ -120,6 +120,21 @@
       "name": "Count to 10 together",
       "date": "2026-12-15",
       "slot": "morning"
+    },
+    {
+      "name": "Building with blocks",
+      "date": "2026-12-15",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Sand play",
+      "date": "2026-12-15",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Coloring & drawing",
+      "date": "2026-12-15",
+      "slot": "afternoon"
     }
   ]
 }
