@@ -1,51 +1,6 @@
 {
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "recent_activities": [
-    {
-      "name": "Paper airplane making",
-      "date": "2026-12-12",
-      "slot": "morning"
-    },
-    {
-      "name": "Baking cookies helper",
-      "date": "2026-12-12",
-      "slot": "morning"
-    },
-    {
-      "name": "Build a blanket fort",
-      "date": "2026-12-12",
-      "slot": "morning"
-    },
-    {
-      "name": "Visit grandparents",
-      "date": "2026-12-12",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Splash in puddles",
-      "date": "2026-12-12",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Kite flying",
-      "date": "2026-12-12",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Music & instruments",
-      "date": "2026-12-12",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Picnic in the garden",
-      "date": "2026-12-12",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Ice cream outing",
-      "date": "2026-12-12",
-      "slot": "afternoon"
-    },
     {
       "name": "Painting with fingers",
       "date": "2026-12-13",
@@ -150,6 +105,21 @@
       "name": "Gentle coloring",
       "date": "2026-12-15",
       "slot": "evening"
+    },
+    {
+      "name": "Morning stretches",
+      "date": "2026-12-16",
+      "slot": "morning"
+    },
+    {
+      "name": "Draw a smiley face",
+      "date": "2026-12-16",
+      "slot": "morning"
+    },
+    {
+      "name": "Pack school bag together",
+      "date": "2026-12-16",
+      "slot": "morning"
     }
   ]
 }
