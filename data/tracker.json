@@ -2064,22 +2064,22 @@
       "afternoon": [
         {
           "id": "2026-12-16-afternoon-0",
-          "name": "Balloon games",
-          "emoji": "🎈",
+          "name": "Treasure hunt",
+          "emoji": "🗺️",
           "category": "creative",
           "completed": false
         },
         {
           "id": "2026-12-16-afternoon-1",
-          "name": "Ball games",
-          "emoji": "⚽",
+          "name": "Dance party",
+          "emoji": "💃",
           "category": "creative",
           "completed": false
         },
         {
           "id": "2026-12-16-afternoon-2",
-          "name": "Puzzle solving",
-          "emoji": "🧩",
+          "name": "Play-dough fun",
+          "emoji": "🫧",
           "category": "creative",
           "completed": false
         }
