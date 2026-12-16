@@ -120,6 +120,21 @@
       "name": "Pack school bag together",
       "date": "2026-12-16",
       "slot": "morning"
+    },
+    {
+      "name": "Balloon games",
+      "date": "2026-12-16",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Ball games",
+      "date": "2026-12-16",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Puzzle solving",
+      "date": "2026-12-16",
+      "slot": "afternoon"
     }
   ]
 }
