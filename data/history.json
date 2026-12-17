@@ -1,36 +1,6 @@
 {
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "recent_activities": [
-    {
-      "name": "Painting with fingers",
-      "date": "2026-12-13",
-      "slot": "morning"
-    },
-    {
-      "name": "Pancake making helper",
-      "date": "2026-12-13",
-      "slot": "morning"
-    },
-    {
-      "name": "Dance to favorite songs",
-      "date": "2026-12-13",
-      "slot": "morning"
-    },
-    {
-      "name": "Obstacle course at home",
-      "date": "2026-12-13",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Craft time (paper cutting)",
-      "date": "2026-12-13",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Swimming pool",
-      "date": "2026-12-13",
-      "slot": "afternoon"
-    },
     {
       "name": "Brush teeth & wash face",
       "date": "2026-12-14",
@@ -165,6 +135,21 @@
       "name": "Cuddle & chat about the day",
       "date": "2026-12-16",
       "slot": "evening"
+    },
+    {
+      "name": "Puzzle solving",
+      "date": "2026-12-17",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Coloring & drawing",
+      "date": "2026-12-17",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Playground time",
+      "date": "2026-12-17",
+      "slot": "afternoon"
     }
   ]
 }
