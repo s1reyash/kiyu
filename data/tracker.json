@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "streak_days": 1,
   "total_stars": 0,
   "history": {
@@ -2128,6 +2128,31 @@
           "id": "2026-12-17-afternoon-2",
           "name": "Playground time",
           "emoji": "🛝",
+          "category": "creative",
+          "completed": false
+        }
+      ]
+    },
+    "2026-12-18": {
+      "afternoon": [
+        {
+          "id": "2026-12-18-afternoon-0",
+          "name": "Pretend cooking",
+          "emoji": "🍳",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-18-afternoon-1",
+          "name": "Car & truck play",
+          "emoji": "🚗",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-18-afternoon-2",
+          "name": "Outdoor cycling",
+          "emoji": "🚲",
           "category": "creative",
           "completed": false
         }

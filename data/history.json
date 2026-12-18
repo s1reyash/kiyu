@@ -1,36 +1,6 @@
 {
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "recent_activities": [
-    {
-      "name": "Brush teeth & wash face",
-      "date": "2026-12-14",
-      "slot": "morning"
-    },
-    {
-      "name": "Sing a nursery rhyme",
-      "date": "2026-12-14",
-      "slot": "morning"
-    },
-    {
-      "name": "Breakfast helper",
-      "date": "2026-12-14",
-      "slot": "morning"
-    },
-    {
-      "name": "Animal figures play",
-      "date": "2026-12-14",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Car & truck play",
-      "date": "2026-12-14",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Outdoor cycling",
-      "date": "2026-12-14",
-      "slot": "afternoon"
-    },
     {
       "name": "Feed the birds",
       "date": "2026-12-15",
@@ -149,6 +119,21 @@
     {
       "name": "Playground time",
       "date": "2026-12-17",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Pretend cooking",
+      "date": "2026-12-18",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Car & truck play",
+      "date": "2026-12-18",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Outdoor cycling",
+      "date": "2026-12-18",
       "slot": "afternoon"
     }
   ]
