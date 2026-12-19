@@ -1,51 +1,6 @@
 {
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "recent_activities": [
-    {
-      "name": "Feed the birds",
-      "date": "2026-12-15",
-      "slot": "morning"
-    },
-    {
-      "name": "Water the plants",
-      "date": "2026-12-15",
-      "slot": "morning"
-    },
-    {
-      "name": "Count to 10 together",
-      "date": "2026-12-15",
-      "slot": "morning"
-    },
-    {
-      "name": "Building with blocks",
-      "date": "2026-12-15",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Sand play",
-      "date": "2026-12-15",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Coloring & drawing",
-      "date": "2026-12-15",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Watch a short cartoon",
-      "date": "2026-12-15",
-      "slot": "evening"
-    },
-    {
-      "name": "Storytime with family",
-      "date": "2026-12-15",
-      "slot": "evening"
-    },
-    {
-      "name": "Gentle coloring",
-      "date": "2026-12-15",
-      "slot": "evening"
-    },
     {
       "name": "Morning stretches",
       "date": "2026-12-16",
@@ -134,6 +89,21 @@
     {
       "name": "Outdoor cycling",
       "date": "2026-12-18",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Visit grandparents",
+      "date": "2026-12-19",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Ride-on toy time",
+      "date": "2026-12-19",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Splash in puddles",
+      "date": "2026-12-19",
       "slot": "afternoon"
     }
   ]
