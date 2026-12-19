@@ -105,6 +105,21 @@
       "name": "Splash in puddles",
       "date": "2026-12-19",
       "slot": "afternoon"
+    },
+    {
+      "name": "Family movie night",
+      "date": "2026-12-19",
+      "slot": "evening"
+    },
+    {
+      "name": "Drawing the day's adventure",
+      "date": "2026-12-19",
+      "slot": "evening"
+    },
+    {
+      "name": "Star gazing",
+      "date": "2026-12-19",
+      "slot": "evening"
     }
   ]
 }
