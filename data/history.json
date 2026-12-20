@@ -75,6 +75,21 @@
       "name": "Swimming pool",
       "date": "2026-12-20",
       "slot": "afternoon"
+    },
+    {
+      "name": "Gentle music listening",
+      "date": "2026-12-20",
+      "slot": "evening"
+    },
+    {
+      "name": "Puppet show",
+      "date": "2026-12-20",
+      "slot": "evening"
+    },
+    {
+      "name": "Warm milk & chat",
+      "date": "2026-12-20",
+      "slot": "evening"
     }
   ]
 }
