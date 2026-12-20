@@ -1,66 +1,6 @@
 {
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "recent_activities": [
-    {
-      "name": "Morning stretches",
-      "date": "2026-12-16",
-      "slot": "morning"
-    },
-    {
-      "name": "Draw a smiley face",
-      "date": "2026-12-16",
-      "slot": "morning"
-    },
-    {
-      "name": "Pack school bag together",
-      "date": "2026-12-16",
-      "slot": "morning"
-    },
-    {
-      "name": "Balloon games",
-      "date": "2026-12-16",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Ball games",
-      "date": "2026-12-16",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Puzzle solving",
-      "date": "2026-12-16",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Treasure hunt",
-      "date": "2026-12-16",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Dance party",
-      "date": "2026-12-16",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Play-dough fun",
-      "date": "2026-12-16",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Look at family photos",
-      "date": "2026-12-16",
-      "slot": "evening"
-    },
-    {
-      "name": "Sticker activity",
-      "date": "2026-12-16",
-      "slot": "evening"
-    },
-    {
-      "name": "Cuddle & chat about the day",
-      "date": "2026-12-16",
-      "slot": "evening"
-    },
     {
       "name": "Puzzle solving",
       "date": "2026-12-17",
@@ -120,6 +60,21 @@
       "name": "Star gazing",
       "date": "2026-12-19",
       "slot": "evening"
+    },
+    {
+      "name": "Obstacle course at home",
+      "date": "2026-12-20",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Kite flying",
+      "date": "2026-12-20",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Swimming pool",
+      "date": "2026-12-20",
+      "slot": "afternoon"
     }
   ]
 }

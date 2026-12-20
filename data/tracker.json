@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "streak_days": 1,
   "total_stars": 0,
   "history": {
@@ -2201,6 +2201,31 @@
           "id": "2026-12-19-evening-2",
           "name": "Star gazing",
           "emoji": "⭐",
+          "category": "creative",
+          "completed": false
+        }
+      ]
+    },
+    "2026-12-20": {
+      "afternoon": [
+        {
+          "id": "2026-12-20-afternoon-0",
+          "name": "Obstacle course at home",
+          "emoji": "🏃",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-20-afternoon-1",
+          "name": "Kite flying",
+          "emoji": "🪁",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-20-afternoon-2",
+          "name": "Swimming pool",
+          "emoji": "🏊",
           "category": "creative",
           "completed": false
         }
