@@ -1,21 +1,6 @@
 {
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "recent_activities": [
-    {
-      "name": "Puzzle solving",
-      "date": "2026-12-17",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Coloring & drawing",
-      "date": "2026-12-17",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Playground time",
-      "date": "2026-12-17",
-      "slot": "afternoon"
-    },
     {
       "name": "Pretend cooking",
       "date": "2026-12-18",
@@ -90,6 +75,21 @@
       "name": "Warm milk & chat",
       "date": "2026-12-20",
       "slot": "evening"
+    },
+    {
+      "name": "Animal figures play",
+      "date": "2026-12-21",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Dance party",
+      "date": "2026-12-21",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Puzzle solving",
+      "date": "2026-12-21",
+      "slot": "afternoon"
     }
   ]
 }
