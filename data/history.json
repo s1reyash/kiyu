@@ -1,36 +1,6 @@
 {
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "recent_activities": [
-    {
-      "name": "Visit grandparents",
-      "date": "2026-12-19",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Ride-on toy time",
-      "date": "2026-12-19",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Splash in puddles",
-      "date": "2026-12-19",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Family movie night",
-      "date": "2026-12-19",
-      "slot": "evening"
-    },
-    {
-      "name": "Drawing the day's adventure",
-      "date": "2026-12-19",
-      "slot": "evening"
-    },
-    {
-      "name": "Star gazing",
-      "date": "2026-12-19",
-      "slot": "evening"
-    },
     {
       "name": "Obstacle course at home",
       "date": "2026-12-20",
@@ -89,6 +59,21 @@
     {
       "name": "Coloring & drawing",
       "date": "2026-12-22",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Play-dough fun",
+      "date": "2026-12-23",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Outdoor cycling",
+      "date": "2026-12-23",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Balloon games",
+      "date": "2026-12-23",
       "slot": "afternoon"
     }
   ]
