@@ -1,36 +1,6 @@
 {
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "recent_activities": [
-    {
-      "name": "Obstacle course at home",
-      "date": "2026-12-20",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Kite flying",
-      "date": "2026-12-20",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Swimming pool",
-      "date": "2026-12-20",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Gentle music listening",
-      "date": "2026-12-20",
-      "slot": "evening"
-    },
-    {
-      "name": "Puppet show",
-      "date": "2026-12-20",
-      "slot": "evening"
-    },
-    {
-      "name": "Warm milk & chat",
-      "date": "2026-12-20",
-      "slot": "evening"
-    },
     {
       "name": "Animal figures play",
       "date": "2026-12-21",
@@ -74,6 +44,21 @@
     {
       "name": "Balloon games",
       "date": "2026-12-23",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Sand play",
+      "date": "2026-12-24",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Pretend cooking",
+      "date": "2026-12-24",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Building with blocks",
+      "date": "2026-12-24",
       "slot": "afternoon"
     }
   ]
