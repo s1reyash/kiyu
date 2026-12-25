@@ -1,21 +1,6 @@
 {
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "recent_activities": [
-    {
-      "name": "Animal figures play",
-      "date": "2026-12-21",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Dance party",
-      "date": "2026-12-21",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Puzzle solving",
-      "date": "2026-12-21",
-      "slot": "afternoon"
-    },
     {
       "name": "Treasure hunt",
       "date": "2026-12-22",
@@ -59,6 +44,21 @@
     {
       "name": "Building with blocks",
       "date": "2026-12-24",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Playground time",
+      "date": "2026-12-25",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Animal figures play",
+      "date": "2026-12-25",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Puzzle solving",
+      "date": "2026-12-25",
       "slot": "afternoon"
     }
   ]

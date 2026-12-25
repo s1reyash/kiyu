@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "streak_days": 1,
   "total_stars": 0,
   "history": {
@@ -2349,6 +2349,31 @@
           "id": "2026-12-24-afternoon-2",
           "name": "Building with blocks",
           "emoji": "🧱",
+          "category": "creative",
+          "completed": false
+        }
+      ]
+    },
+    "2026-12-25": {
+      "afternoon": [
+        {
+          "id": "2026-12-25-afternoon-0",
+          "name": "Playground time",
+          "emoji": "🛝",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-25-afternoon-1",
+          "name": "Animal figures play",
+          "emoji": "🦕",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-25-afternoon-2",
+          "name": "Puzzle solving",
+          "emoji": "🧩",
           "category": "creative",
           "completed": false
         }
