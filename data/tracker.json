@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "streak_days": 1,
   "total_stars": 0,
   "history": {
@@ -2374,6 +2374,31 @@
           "id": "2026-12-25-afternoon-2",
           "name": "Puzzle solving",
           "emoji": "🧩",
+          "category": "creative",
+          "completed": false
+        }
+      ]
+    },
+    "2026-12-26": {
+      "afternoon": [
+        {
+          "id": "2026-12-26-afternoon-0",
+          "name": "Zoo animal book reading",
+          "emoji": "🦁",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-26-afternoon-1",
+          "name": "Kite flying",
+          "emoji": "🪁",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-26-afternoon-2",
+          "name": "Obstacle course at home",
+          "emoji": "🏃",
           "category": "creative",
           "completed": false
         }
