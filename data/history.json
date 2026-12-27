@@ -1,21 +1,6 @@
 {
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "recent_activities": [
-    {
-      "name": "Play-dough fun",
-      "date": "2026-12-23",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Outdoor cycling",
-      "date": "2026-12-23",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Balloon games",
-      "date": "2026-12-23",
-      "slot": "afternoon"
-    },
     {
       "name": "Sand play",
       "date": "2026-12-24",
@@ -59,6 +44,21 @@
     {
       "name": "Obstacle course at home",
       "date": "2026-12-26",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Ride-on toy time",
+      "date": "2026-12-27",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Visit the park",
+      "date": "2026-12-27",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Splash in puddles",
+      "date": "2026-12-27",
       "slot": "afternoon"
     }
   ]
