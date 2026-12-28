@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "streak_days": 1,
   "total_stars": 0,
   "history": {
@@ -2424,6 +2424,31 @@
           "id": "2026-12-27-afternoon-2",
           "name": "Splash in puddles",
           "emoji": "💦",
+          "category": "creative",
+          "completed": false
+        }
+      ]
+    },
+    "2026-12-28": {
+      "afternoon": [
+        {
+          "id": "2026-12-28-afternoon-0",
+          "name": "Car & truck play",
+          "emoji": "🚗",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-28-afternoon-1",
+          "name": "Sand play",
+          "emoji": "🏖️",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-28-afternoon-2",
+          "name": "Dance party",
+          "emoji": "💃",
           "category": "creative",
           "completed": false
         }
