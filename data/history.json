@@ -1,21 +1,6 @@
 {
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "recent_activities": [
-    {
-      "name": "Playground time",
-      "date": "2026-12-25",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Animal figures play",
-      "date": "2026-12-25",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Puzzle solving",
-      "date": "2026-12-25",
-      "slot": "afternoon"
-    },
     {
       "name": "Zoo animal book reading",
       "date": "2026-12-26",
@@ -60,6 +45,21 @@
       "name": "Dance party",
       "date": "2026-12-28",
       "slot": "afternoon"
+    },
+    {
+      "name": "Pick today's outfit",
+      "date": "2026-12-29",
+      "slot": "morning"
+    },
+    {
+      "name": "Draw a smiley face",
+      "date": "2026-12-29",
+      "slot": "morning"
+    },
+    {
+      "name": "Water the plants",
+      "date": "2026-12-29",
+      "slot": "morning"
     }
   ]
 }
