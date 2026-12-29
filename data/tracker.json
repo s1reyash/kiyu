@@ -2477,6 +2477,29 @@
           "category": "creative",
           "completed": false
         }
+      ],
+      "afternoon": [
+        {
+          "id": "2026-12-29-afternoon-0",
+          "name": "Building with blocks",
+          "emoji": "🧱",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-29-afternoon-1",
+          "name": "Treasure hunt",
+          "emoji": "🗺️",
+          "category": "creative",
+          "completed": false
+        },
+        {
+          "id": "2026-12-29-afternoon-2",
+          "name": "Play-dough fun",
+          "emoji": "🫧",
+          "category": "creative",
+          "completed": false
+        }
       ]
     }
   },
