@@ -1,21 +1,6 @@
 {
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "recent_activities": [
-    {
-      "name": "Zoo animal book reading",
-      "date": "2026-12-26",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Kite flying",
-      "date": "2026-12-26",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Obstacle course at home",
-      "date": "2026-12-26",
-      "slot": "afternoon"
-    },
     {
       "name": "Ride-on toy time",
       "date": "2026-12-27",
@@ -74,6 +59,21 @@
     {
       "name": "Play-dough fun",
       "date": "2026-12-29",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Coloring & drawing",
+      "date": "2026-12-30",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Balloon games",
+      "date": "2026-12-30",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Puzzle solving",
+      "date": "2026-12-30",
       "slot": "afternoon"
     }
   ]
