@@ -1,21 +1,6 @@
 {
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "recent_activities": [
-    {
-      "name": "Ride-on toy time",
-      "date": "2026-12-27",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Visit the park",
-      "date": "2026-12-27",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Splash in puddles",
-      "date": "2026-12-27",
-      "slot": "afternoon"
-    },
     {
       "name": "Car & truck play",
       "date": "2026-12-28",
@@ -74,6 +59,21 @@
     {
       "name": "Puzzle solving",
       "date": "2026-12-30",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Pretend cooking",
+      "date": "2026-12-31",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Playground time",
+      "date": "2026-12-31",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Outdoor cycling",
+      "date": "2026-12-31",
       "slot": "afternoon"
     }
   ]
