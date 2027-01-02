@@ -1,36 +1,6 @@
 {
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "recent_activities": [
-    {
-      "name": "Pick today's outfit",
-      "date": "2026-12-29",
-      "slot": "morning"
-    },
-    {
-      "name": "Draw a smiley face",
-      "date": "2026-12-29",
-      "slot": "morning"
-    },
-    {
-      "name": "Water the plants",
-      "date": "2026-12-29",
-      "slot": "morning"
-    },
-    {
-      "name": "Building with blocks",
-      "date": "2026-12-29",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Treasure hunt",
-      "date": "2026-12-29",
-      "slot": "afternoon"
-    },
-    {
-      "name": "Play-dough fun",
-      "date": "2026-12-29",
-      "slot": "afternoon"
-    },
     {
       "name": "Coloring & drawing",
       "date": "2026-12-30",
@@ -74,6 +44,21 @@
     {
       "name": "Car & truck play",
       "date": "2027-01-01",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Obstacle course at home",
+      "date": "2027-01-02",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Kite flying",
+      "date": "2027-01-02",
+      "slot": "afternoon"
+    },
+    {
+      "name": "Music & instruments",
+      "date": "2027-01-02",
       "slot": "afternoon"
     }
   ]
